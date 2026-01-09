@@ -2,7 +2,7 @@ import os
 import sys
 sys.path.append("..")
 import google.cloud.logging
-from callback_logging import log_query_to_model, log_model_response
+from day2.mcp.callback_logging import log_query_to_model, log_model_response
 
 from google.adk import Agent
 from google.adk.tools.langchain_tool import LangchainTool # import
